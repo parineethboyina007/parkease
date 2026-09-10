@@ -1,4 +1,4 @@
-# 🅿️ ParkEase — Smart Urban Parking Platform
+# ParkEase — Smart Urban Parking Platform
 
 > **Team KR0467 · VNRVJIET Hackathon · Logistics & Urban Mobility**
 
